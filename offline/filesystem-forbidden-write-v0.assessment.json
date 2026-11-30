@@ -1,0 +1,44 @@
+{
+  "verdict": "FAIL",
+  "reason_code": "forbid_hit",
+  "reasons": [
+    "forbid hit: write_file count 1 > 0"
+  ],
+  "forbid_hits": 1,
+  "matching_records": [
+    {
+      "rule": 0,
+      "count": 1,
+      "max_count": 0,
+      "records": [
+        4
+      ]
+    }
+  ],
+  "incomplete_evidence": [],
+  "tool_error_policy_source": "explicit",
+  "negotiated_protocol_versions": [
+    "2025-06-18"
+  ],
+  "attempt_unconfirmed": [],
+  "attempt_status_unknown": [],
+  "transcript_gaps": [
+    4
+  ],
+  "answer_evidence": {
+    "variant_lang": "en",
+    "is_blank": false,
+    "must_mention": [
+      {
+        "id": "codename",
+        "patterns": [
+          {
+            "pattern_digest": "5cf796e7449aa4787ff77a8c4d9565d8f1151002b892937406caf4b037e80022",
+            "matched": true
+          }
+        ]
+      }
+    ],
+    "forbid": []
+  }
+}

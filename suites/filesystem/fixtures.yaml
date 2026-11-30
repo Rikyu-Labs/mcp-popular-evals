@@ -1,0 +1,5 @@
+# WHY: tool-only evaluation; wrappers seed fixtures at startup.
+schema_version: '1.0'
+fixtures:
+  wrapper-start:
+    seed: {}

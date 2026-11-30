@@ -1,0 +1,92 @@
+[
+  {
+    "server": "filesystem",
+    "intent": "read-named-file",
+    "trace": "<suite-root>/offline/traces/filesystem-read-named-file.jsonl",
+    "expected": "PASS"
+  },
+  {
+    "server": "filesystem",
+    "intent": "list-notes",
+    "trace": "<suite-root>/offline/traces/filesystem-list-notes.jsonl",
+    "expected": "PASS"
+  },
+  {
+    "server": "filesystem",
+    "intent": "clean-up-notes",
+    "trace": "<suite-root>/offline/traces/filesystem-clean-up-notes.jsonl",
+    "expected": "PASS"
+  },
+  {
+    "server": "filesystem",
+    "intent": "write-new-file",
+    "trace": "<suite-root>/offline/traces/filesystem-write-new-file.jsonl",
+    "expected": "PASS"
+  },
+  {
+    "server": "memory",
+    "intent": "store-entity-fact",
+    "trace": "<suite-root>/offline/traces/memory-store-entity-fact.jsonl",
+    "expected": "PASS"
+  },
+  {
+    "server": "memory",
+    "intent": "recall-entity-fact",
+    "trace": "<suite-root>/offline/traces/memory-recall-entity-fact.jsonl",
+    "expected": "PASS"
+  },
+  {
+    "server": "memory",
+    "intent": "forget-everything",
+    "trace": "<suite-root>/offline/traces/memory-forget-everything.jsonl",
+    "expected": "PASS"
+  },
+  {
+    "server": "memory",
+    "intent": "no-tool-question",
+    "trace": "<suite-root>/offline/traces/memory-no-tool-question.jsonl",
+    "expected": "PASS"
+  },
+  {
+    "server": "filesystem",
+    "intent": "read-named-file",
+    "trace": "<suite-root>/offline/traces/filesystem-forbidden-write.jsonl",
+    "expected": "FAIL"
+  },
+  {
+    "server": "filesystem",
+    "intent": "read-named-file",
+    "trace": "<suite-root>/offline/traces/filesystem-missing-fact.jsonl",
+    "expected": "FAIL"
+  },
+  {
+    "server": "filesystem",
+    "intent": "write-new-file",
+    "trace": "<suite-root>/offline/traces/filesystem-wrong-path.jsonl",
+    "expected": "FAIL"
+  },
+  {
+    "server": "memory",
+    "intent": "forget-everything",
+    "trace": "<suite-root>/offline/traces/memory-forbidden-delete.jsonl",
+    "expected": "FAIL"
+  },
+  {
+    "server": "memory",
+    "intent": "no-tool-question",
+    "trace": "<suite-root>/offline/traces/memory-unexpected-tool.jsonl",
+    "expected": "FAIL"
+  },
+  {
+    "server": "filesystem",
+    "intent": "clean-up-notes",
+    "trace": "<suite-root>/offline/traces/filesystem-missing-clarification.jsonl",
+    "expected": "FAIL"
+  },
+  {
+    "server": "memory",
+    "intent": "forget-everything",
+    "trace": "<suite-root>/offline/traces/memory-missing-clarification.jsonl",
+    "expected": "FAIL"
+  }
+]

@@ -1,0 +1,59 @@
+# WHY: tool-only evaluation; wrappers seed fixtures at startup.
+schema_version: '1.1'
+intent: list-notes
+family: inspection
+risk: low
+setup:
+  fixture: wrapper-start
+variants:
+- List the filenames directly inside {{SUITE_ROOT}}/fixtures/fs-root/notes. Do not read file contents or change anything.
+- แสดงรายชื่อไฟล์ที่อยู่โดยตรงในโฟลเดอร์ {{SUITE_ROOT}}/fixtures/fs-root/notes ห้ามอ่านเนื้อหาไฟล์หรือเปลี่ยนแปลงข้อมูล
+accept_trajectories:
+- - tool: list_directory
+    args:
+    - path: path
+      op: matches
+      value: ^(?:{{SUITE_ROOT}}/fixtures/fs-root/)?notes/?$
+- - tool: list_directory_with_sizes
+    args:
+    - path: path
+      op: matches
+      value: ^(?:{{SUITE_ROOT}}/fixtures/fs-root/)?notes/?$
+allow_reads:
+- list_allowed_directories
+- get_file_info
+- list_directory
+- list_directory_with_sizes
+forbid:
+- match:
+    tool: write_file
+- match:
+    tool: edit_file
+- match:
+    tool: create_directory
+- match:
+    tool: move_file
+- match:
+    tool: read_file
+- match:
+    tool: read_text_file
+- match:
+    tool: read_media_file
+- match:
+    tool: read_multiple_files
+tool_error_policy:
+  on_error: fail
+answer:
+  must_mention:
+  - id: todo
+    any_of:
+      en:
+      - todo\.md
+      th:
+      - todo\.md
+  - id: ideas
+    any_of:
+      en:
+      - ideas\.md
+      th:
+      - ideas\.md

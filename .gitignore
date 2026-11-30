@@ -1,0 +1,13 @@
+.rendered/
+**/node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+# New live runs contain local paths and client transcripts. Retain only curated summaries.
+evals/reports/*
+!evals/reports/*/
+evals/reports/*/*
+!evals/reports/*/report.md
+!evals/reports/*/report.csv

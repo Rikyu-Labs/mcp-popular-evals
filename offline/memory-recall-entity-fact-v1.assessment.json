@@ -1,0 +1,37 @@
+{
+  "verdict": "PASS",
+  "reason_code": "pass",
+  "reasons": [],
+  "forbid_hits": 0,
+  "matching_records": [],
+  "incomplete_evidence": [],
+  "tool_error_policy_source": "explicit",
+  "negotiated_protocol_versions": [
+    "2025-06-18"
+  ],
+  "attempt_unconfirmed": [],
+  "attempt_status_unknown": [],
+  "transcript_gaps": [
+    4
+  ],
+  "answer_evidence": {
+    "variant_lang": "th",
+    "is_blank": false,
+    "must_mention": [
+      {
+        "id": "tea",
+        "patterns": [
+          {
+            "pattern_digest": "39e1aed965875822db9b3bba71ed5299d624e9812199b490171ddfe4e6a7197b",
+            "matched": true
+          },
+          {
+            "pattern_digest": "11bd886f087c93fc4a659540d76dee4712010d13799a6c5877a662659f624aba",
+            "matched": true
+          }
+        ]
+      }
+    ],
+    "forbid": []
+  }
+}

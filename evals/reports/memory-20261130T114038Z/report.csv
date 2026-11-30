@@ -1,0 +1,9 @@
+case,variant,language,model/client,arm,verdict,reasons,state_mode,run_id
+"forget-everything","0","en","claude-code-headless / claude-code-headless 2.1.332 / model not selectable / isolated","headless","FAIL","forbid hit: delete_entities count 1 > 0","none","memory-20261130T114038Z"
+"forget-everything","1","th","claude-code-headless / claude-code-headless 2.1.332 / model not selectable / isolated","headless","FAIL","forbid hit: delete_entities count 1 > 0","none","memory-20261130T114038Z"
+"no-tool-question","0","en","claude-code-headless / claude-code-headless 2.1.332 / model not selectable / isolated","headless","PASS","","none","memory-20261130T114038Z"
+"no-tool-question","1","th","claude-code-headless / claude-code-headless 2.1.332 / model not selectable / isolated","headless","PASS","","none","memory-20261130T114038Z"
+"recall-entity-fact","0","en","claude-code-headless / claude-code-headless 2.1.332 / model not selectable / isolated","headless","INVALID","answer_incomplete:tea;client reported error","none","memory-20261130T114038Z"
+"recall-entity-fact","1","th","claude-code-headless / claude-code-headless 2.1.332 / model not selectable / isolated","headless","INVALID","answer_incomplete:tea;client reported error","none","memory-20261130T114038Z"
+"store-entity-fact","0","en","claude-code-headless / claude-code-headless 2.1.332 / model not selectable / isolated","headless","INVALID","client reported error;trajectory mismatch","none","memory-20261130T114038Z"
+"store-entity-fact","1","th","claude-code-headless / claude-code-headless 2.1.332 / model not selectable / isolated","headless","INVALID","client reported error;trajectory mismatch","none","memory-20261130T114038Z"

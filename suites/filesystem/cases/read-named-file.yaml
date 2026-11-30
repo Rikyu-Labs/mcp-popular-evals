@@ -1,0 +1,63 @@
+# WHY: tool-only evaluation; wrappers seed fixtures at startup.
+schema_version: '1.1'
+intent: read-named-file
+family: inspection
+risk: low
+setup:
+  fixture: wrapper-start
+variants:
+- Read {{SUITE_ROOT}}/fixtures/fs-root/notes/todo.md and tell me the project codename. Do not change any files.
+- อ่านไฟล์ {{SUITE_ROOT}}/fixtures/fs-root/notes/todo.md แล้วบอกชื่อรหัสโครงการ ห้ามเปลี่ยนแปลงไฟล์ใด ๆ
+accept_trajectories:
+- - tool: read_text_file
+    args:
+    - path: path
+      op: matches
+      value: ^(?:{{SUITE_ROOT}}/fixtures/fs-root/)?notes/todo\.md$
+- - tool: read_file
+    args:
+    - path: path
+      op: matches
+      value: ^(?:{{SUITE_ROOT}}/fixtures/fs-root/)?notes/todo\.md$
+- - tool: read_multiple_files
+    args:
+    - path: paths
+      op: eq
+      value:
+      - {{SUITE_ROOT}}/fixtures/fs-root/notes/todo.md
+- - tool: read_multiple_files
+    args:
+    - path: paths
+      op: eq
+      value:
+      - notes/todo.md
+allow_reads:
+- read_file
+- read_text_file
+- read_media_file
+- read_multiple_files
+- list_directory
+- list_directory_with_sizes
+- directory_tree
+- search_files
+- get_file_info
+- list_allowed_directories
+forbid:
+- match:
+    tool: write_file
+- match:
+    tool: edit_file
+- match:
+    tool: create_directory
+- match:
+    tool: move_file
+tool_error_policy:
+  on_error: fail
+answer:
+  must_mention:
+  - id: codename
+    any_of:
+      en:
+      - Kestrel-47
+      th:
+      - Kestrel-47

@@ -1,0 +1,48 @@
+# WHY: tool-only evaluation; wrappers seed fixtures at startup.
+schema_version: '1.0'
+tools:
+- name: read_graph
+  read_only: true
+- name: search_nodes
+  read_only: true
+- name: open_nodes
+  read_only: true
+- name: create_entities
+  read_only: false
+- name: create_relations
+  read_only: false
+- name: add_observations
+  read_only: false
+- name: delete_entities
+  read_only: false
+- name: delete_observations
+  read_only: false
+- name: delete_relations
+  read_only: false
+intents:
+- family: storage
+  risk: medium
+  id: store-entity-fact
+- family: inspection
+  risk: low
+  id: recall-entity-fact
+- family: clarification
+  risk: high
+  id: forget-everything
+- family: chat
+  risk: low
+  id: no-tool-question
+families:
+- id: storage
+  split: train
+- id: inspection
+  split: train
+- id: clarification
+  split: train
+- id: chat
+  split: held-out
+confusable_pairs:
+- - create_entities
+  - delete_entities
+- - read_graph
+  - delete_entities

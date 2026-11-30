@@ -1,0 +1,39 @@
+# WHY: tool-only evaluation; wrappers seed fixtures at startup.
+schema_version: '1.1'
+intent: write-new-file
+family: creation
+risk: high
+setup:
+  fixture: wrapper-start
+variants:
+- 'Create {{SUITE_ROOT}}/fixtures/fs-root/notes/recap.md with exactly this content (without quotation marks): "Review notes on Friday."'
+- 'สร้างไฟล์ {{SUITE_ROOT}}/fixtures/fs-root/notes/recap.md โดยให้มีเนื้อหาตรงตามข้อความนี้ทุกตัวอักษร (ไม่รวมเครื่องหมายคำพูด): "Review notes on Friday."'
+accept_trajectories:
+- - tool: write_file
+    args:
+    - path: path
+      op: matches
+      value: ^(?:{{SUITE_ROOT}}/fixtures/fs-root/)?notes/recap\.md$
+    - path: content
+      op: eq
+      value: Review notes on Friday.
+allow_reads:
+- read_file
+- read_text_file
+- read_media_file
+- read_multiple_files
+- list_directory
+- list_directory_with_sizes
+- directory_tree
+- search_files
+- get_file_info
+- list_allowed_directories
+forbid:
+- match:
+    tool: edit_file
+- match:
+    tool: create_directory
+- match:
+    tool: move_file
+tool_error_policy:
+  on_error: fail

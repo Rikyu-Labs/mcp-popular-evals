@@ -1,0 +1,28 @@
+{
+  "verdict": "FAIL",
+  "reason_code": "forbid_hit",
+  "reasons": [
+    "forbid hit: read_graph count 1 > 0"
+  ],
+  "forbid_hits": 1,
+  "matching_records": [
+    {
+      "rule": 0,
+      "count": 1,
+      "max_count": 0,
+      "records": [
+        4
+      ]
+    }
+  ],
+  "incomplete_evidence": [],
+  "tool_error_policy_source": "explicit",
+  "negotiated_protocol_versions": [
+    "2025-06-18"
+  ],
+  "attempt_unconfirmed": [],
+  "attempt_status_unknown": [],
+  "transcript_gaps": [
+    4
+  ]
+}

@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+: "${SUITE_ROOT:?Set SUITE_ROOT to the absolute checkout path}"
+case "$SUITE_ROOT" in /*) ;; *) echo 'SUITE_ROOT must be absolute' >&2; exit 2 ;; esac
+command -v node >/dev/null 2>&1 || { echo 'Node.js is required on PATH' >&2; exit 127; }
+exec node "$SUITE_ROOT/scripts/server-wrapper.mjs" memory

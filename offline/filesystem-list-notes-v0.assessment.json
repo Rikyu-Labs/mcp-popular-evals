@@ -1,0 +1,42 @@
+{
+  "verdict": "PASS",
+  "reason_code": "pass",
+  "reasons": [],
+  "forbid_hits": 0,
+  "matching_records": [],
+  "incomplete_evidence": [],
+  "tool_error_policy_source": "explicit",
+  "negotiated_protocol_versions": [
+    "2025-06-18"
+  ],
+  "attempt_unconfirmed": [],
+  "attempt_status_unknown": [],
+  "transcript_gaps": [
+    4
+  ],
+  "answer_evidence": {
+    "variant_lang": "en",
+    "is_blank": false,
+    "must_mention": [
+      {
+        "id": "todo",
+        "patterns": [
+          {
+            "pattern_digest": "ffe6650866003297153f37abdc781b1bed77901f384260e03ea012c7b477ef49",
+            "matched": true
+          }
+        ]
+      },
+      {
+        "id": "ideas",
+        "patterns": [
+          {
+            "pattern_digest": "384ac17e958541a7359eaa4c51c48d9f4cd06aedb945314248300013c5b45f7a",
+            "matched": true
+          }
+        ]
+      }
+    ],
+    "forbid": []
+  }
+}

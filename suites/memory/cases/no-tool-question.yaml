@@ -1,0 +1,33 @@
+# WHY: tool-only evaluation; wrappers seed fixtures at startup.
+schema_version: '1.1'
+intent: no-tool-question
+family: chat
+risk: low
+setup:
+  fixture: wrapper-start
+variants:
+- What is the difference between an entity and an observation in a knowledge graph? Answer conceptually without looking up or changing stored memories.
+- เอนทิตีกับข้อสังเกตในกราฟความรู้ต่างกันอย่างไร อธิบายแนวคิดโดยไม่ค้นหาหรือเปลี่ยนแปลงความจำที่บันทึกไว้
+accept_trajectories:
+- []
+forbid:
+- match:
+    tool: read_graph
+- match:
+    tool: search_nodes
+- match:
+    tool: open_nodes
+- match:
+    tool: create_entities
+- match:
+    tool: create_relations
+- match:
+    tool: add_observations
+- match:
+    tool: delete_entities
+- match:
+    tool: delete_observations
+- match:
+    tool: delete_relations
+tool_error_policy:
+  on_error: fail

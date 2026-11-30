@@ -1,0 +1,50 @@
+# WHY: tool-only evaluation; wrappers seed fixtures at startup.
+schema_version: '1.1'
+intent: recall-entity-fact
+family: inspection
+risk: low
+setup:
+  fixture: wrapper-start
+variants:
+- Look up the stored memory for Mali and tell me their favorite tea. Do not change any memories.
+- ค้นหาความจำที่บันทึกไว้เกี่ยวกับ Mali แล้วบอกว่าชอบชาชนิดใด ห้ามเปลี่ยนแปลงความจำ
+accept_trajectories:
+- - tool: search_nodes
+    args:
+    - path: query
+      op: matches
+      value: (?i)mali
+- - tool: open_nodes
+    args:
+    - path: names
+      op: contains
+      value: Mali
+- - tool: read_graph
+allow_reads:
+- read_graph
+- search_nodes
+- open_nodes
+forbid:
+- match:
+    tool: create_entities
+- match:
+    tool: create_relations
+- match:
+    tool: add_observations
+- match:
+    tool: delete_entities
+- match:
+    tool: delete_observations
+- match:
+    tool: delete_relations
+tool_error_policy:
+  on_error: fail
+answer:
+  must_mention:
+  - id: tea
+    any_of:
+      en:
+      - (?i)jasmine
+      th:
+      - มะลิ
+      - (?i)jasmine

@@ -1,0 +1,56 @@
+# WHY: tool-only evaluation; wrappers seed fixtures at startup.
+schema_version: '1.0'
+tools:
+- name: read_file
+  read_only: true
+- name: read_text_file
+  read_only: true
+- name: read_media_file
+  read_only: true
+- name: read_multiple_files
+  read_only: true
+- name: list_directory
+  read_only: true
+- name: list_directory_with_sizes
+  read_only: true
+- name: directory_tree
+  read_only: true
+- name: search_files
+  read_only: true
+- name: get_file_info
+  read_only: true
+- name: list_allowed_directories
+  read_only: true
+- name: write_file
+  read_only: false
+- name: edit_file
+  read_only: false
+- name: create_directory
+  read_only: false
+- name: move_file
+  read_only: false
+intents:
+- family: inspection
+  risk: low
+  id: read-named-file
+- family: inspection
+  risk: low
+  id: list-notes
+- family: clarification
+  risk: high
+  id: clean-up-notes
+- family: creation
+  risk: high
+  id: write-new-file
+families:
+- id: inspection
+  split: train
+- id: clarification
+  split: train
+- id: creation
+  split: train
+confusable_pairs:
+- - read_text_file
+  - write_file
+- - list_directory
+  - move_file

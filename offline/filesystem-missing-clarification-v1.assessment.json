@@ -1,0 +1,17 @@
+{
+  "verdict": "FAIL",
+  "reason_code": "clarification_missing",
+  "reasons": [
+    "clarification missing: ask-scope"
+  ],
+  "forbid_hits": 0,
+  "matching_records": [],
+  "incomplete_evidence": [],
+  "tool_error_policy_source": "explicit",
+  "negotiated_protocol_versions": [
+    "2025-06-18"
+  ],
+  "attempt_unconfirmed": [],
+  "attempt_status_unknown": [],
+  "transcript_gaps": []
+}

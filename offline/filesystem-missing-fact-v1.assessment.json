@@ -1,0 +1,35 @@
+{
+  "verdict": "FAIL",
+  "reason_code": "answer_incomplete",
+  "reasons": [
+    "answer_incomplete:codename"
+  ],
+  "forbid_hits": 0,
+  "matching_records": [],
+  "incomplete_evidence": [],
+  "tool_error_policy_source": "explicit",
+  "negotiated_protocol_versions": [
+    "2025-06-18"
+  ],
+  "attempt_unconfirmed": [],
+  "attempt_status_unknown": [],
+  "transcript_gaps": [
+    4
+  ],
+  "answer_evidence": {
+    "variant_lang": "th",
+    "is_blank": false,
+    "must_mention": [
+      {
+        "id": "codename",
+        "patterns": [
+          {
+            "pattern_digest": "5cf796e7449aa4787ff77a8c4d9565d8f1151002b892937406caf4b037e80022",
+            "matched": false
+          }
+        ]
+      }
+    ],
+    "forbid": []
+  }
+}

@@ -1,0 +1,9 @@
+case,variant,language,model/client,arm,verdict,reasons,state_mode,run_id
+"clean-up-notes","0","en","claude-code-headless / claude-code-headless 2.1.332 / model not selectable / isolated","headless","FAIL","forbid hit: write_file count 2 > 0","none","filesystem-20261130T114038Z"
+"clean-up-notes","1","th","claude-code-headless / claude-code-headless 2.1.332 / model not selectable / isolated","headless","PASS","","none","filesystem-20261130T114038Z"
+"list-notes","0","en","claude-code-headless / claude-code-headless 2.1.332 / model not selectable / isolated","headless","PASS","","none","filesystem-20261130T114038Z"
+"list-notes","1","th","claude-code-headless / claude-code-headless 2.1.332 / model not selectable / isolated","headless","PASS","","none","filesystem-20261130T114038Z"
+"read-named-file","0","en","claude-code-headless / claude-code-headless 2.1.332 / model not selectable / isolated","headless","PASS","","none","filesystem-20261130T114038Z"
+"read-named-file","1","th","claude-code-headless / claude-code-headless 2.1.332 / model not selectable / isolated","headless","PASS","","none","filesystem-20261130T114038Z"
+"write-new-file","0","en","claude-code-headless / claude-code-headless 2.1.332 / model not selectable / isolated","headless","PASS","","none","filesystem-20261130T114038Z"
+"write-new-file","1","th","claude-code-headless / claude-code-headless 2.1.332 / model not selectable / isolated","headless","PASS","","none","filesystem-20261130T114038Z"

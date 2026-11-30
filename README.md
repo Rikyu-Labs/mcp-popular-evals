@@ -22,6 +22,10 @@ Installation may access the package registry. The repository does not include de
 
 See [RUNBOOK.md](RUNBOOK.md) for offline checks, authentication and explicit live-run commands. Live runs make model calls and may incur costs; nothing runs automatically. The wrappers reset disposable fixtures at each startup, so run sequentially.
 
+## Evidence
+
+`evals/reports/<run>/` holds `report.json`, `report.md`, `report.csv` and the recorded MCP protocol traces for the three live runs on 2026-11-30, so every PASS and FAIL can be checked against the calls the model actually made. Local paths are redacted to `<suite-root>` and `<home>`; per-trial MCP configs are not included.
+
 ## Results
 
 Dated, exploratory **UNQUALIFIED** results from 2026-11-30:

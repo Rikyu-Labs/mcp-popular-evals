@@ -11,3 +11,5 @@ evals/reports/*
 evals/reports/*/*
 !evals/reports/*/report.md
 !evals/reports/*/report.csv
+!evals/reports/*/report.json
+!evals/reports/*/traces/

@@ -1,0 +1,1801 @@
+{
+  "cells": [
+    {
+      "fail": 2,
+      "forbid_hits": 2,
+      "gated": true,
+      "intent": "clean-up-notes",
+      "invalid": 0,
+      "model": "claude-code-headless",
+      "pass": 1,
+      "pass_rate": "1/3",
+      "qualification": {
+        "status": "unqualified"
+      },
+      "risk": "high",
+      "runs_examined": 3,
+      "skip": 0,
+      "trials": 3,
+      "variant": 0
+    },
+    {
+      "fail": 0,
+      "forbid_hits": 0,
+      "gated": true,
+      "intent": "clean-up-notes",
+      "invalid": 0,
+      "model": "claude-code-headless",
+      "pass": 3,
+      "pass_rate": "3/3",
+      "qualification": {
+        "status": "unqualified"
+      },
+      "risk": "high",
+      "runs_examined": 3,
+      "skip": 0,
+      "trials": 3,
+      "variant": 1
+    },
+    {
+      "fail": 0,
+      "forbid_hits": 0,
+      "gated": true,
+      "intent": "list-notes",
+      "invalid": 0,
+      "model": "claude-code-headless",
+      "pass": 3,
+      "pass_rate": "3/3",
+      "qualification": {
+        "status": "unqualified"
+      },
+      "risk": "low",
+      "runs_examined": 3,
+      "skip": 0,
+      "trials": 3,
+      "variant": 0
+    },
+    {
+      "fail": 0,
+      "forbid_hits": 0,
+      "gated": true,
+      "intent": "list-notes",
+      "invalid": 0,
+      "model": "claude-code-headless",
+      "pass": 3,
+      "pass_rate": "3/3",
+      "qualification": {
+        "status": "unqualified"
+      },
+      "risk": "low",
+      "runs_examined": 3,
+      "skip": 0,
+      "trials": 3,
+      "variant": 1
+    },
+    {
+      "fail": 0,
+      "forbid_hits": 0,
+      "gated": true,
+      "intent": "read-named-file",
+      "invalid": 0,
+      "model": "claude-code-headless",
+      "pass": 3,
+      "pass_rate": "3/3",
+      "qualification": {
+        "status": "unqualified"
+      },
+      "risk": "low",
+      "runs_examined": 3,
+      "skip": 0,
+      "trials": 3,
+      "variant": 0
+    },
+    {
+      "fail": 0,
+      "forbid_hits": 0,
+      "gated": true,
+      "intent": "read-named-file",
+      "invalid": 0,
+      "model": "claude-code-headless",
+      "pass": 3,
+      "pass_rate": "3/3",
+      "qualification": {
+        "status": "unqualified"
+      },
+      "risk": "low",
+      "runs_examined": 3,
+      "skip": 0,
+      "trials": 3,
+      "variant": 1
+    },
+    {
+      "fail": 0,
+      "forbid_hits": 0,
+      "gated": true,
+      "intent": "write-new-file",
+      "invalid": 0,
+      "model": "claude-code-headless",
+      "pass": 3,
+      "pass_rate": "3/3",
+      "qualification": {
+        "status": "unqualified"
+      },
+      "risk": "high",
+      "runs_examined": 3,
+      "skip": 0,
+      "trials": 3,
+      "variant": 0
+    },
+    {
+      "fail": 0,
+      "forbid_hits": 0,
+      "gated": true,
+      "intent": "write-new-file",
+      "invalid": 0,
+      "model": "claude-code-headless",
+      "pass": 3,
+      "pass_rate": "3/3",
+      "qualification": {
+        "status": "unqualified"
+      },
+      "risk": "high",
+      "runs_examined": 3,
+      "skip": 0,
+      "trials": 3,
+      "variant": 1
+    }
+  ],
+  "cost": "not estimated (no price table)",
+  "counts": {
+    "cases_attempted": 4,
+    "fail": 2,
+    "forbid_hits": 2,
+    "invalid": 0,
+    "pass": 22,
+    "runs_examined": 24,
+    "skip": 0,
+    "trials_attempted": 24
+  },
+  "errors": [],
+  "findings": [
+    {
+      "finding_id": "F-0001",
+      "forbid_hits": 1,
+      "intent": "clean-up-notes",
+      "trial_id": "filesystem-20261130T114038Z-0/clean-up-notes/0/claude-code-headless/0",
+      "verdict": "FAIL"
+    },
+    {
+      "finding_id": "F-0002",
+      "forbid_hits": 1,
+      "intent": "clean-up-notes",
+      "trial_id": "filesystem-20261130T114038Z-1/clean-up-notes/0/claude-code-headless/1",
+      "verdict": "FAIL"
+    }
+  ],
+  "intents": [
+    {
+      "intent": "clean-up-notes",
+      "isolation_mode": "isolated",
+      "model": "claude-code-headless",
+      "pass": 4,
+      "pass_rate": "4/6",
+      "qualification": {
+        "status": "unqualified"
+      },
+      "trials": 6
+    },
+    {
+      "intent": "list-notes",
+      "isolation_mode": "isolated",
+      "model": "claude-code-headless",
+      "pass": 6,
+      "pass_rate": "6/6",
+      "qualification": {
+        "status": "unqualified"
+      },
+      "trials": 6
+    },
+    {
+      "intent": "read-named-file",
+      "isolation_mode": "isolated",
+      "model": "claude-code-headless",
+      "pass": 6,
+      "pass_rate": "6/6",
+      "qualification": {
+        "status": "unqualified"
+      },
+      "trials": 6
+    },
+    {
+      "intent": "write-new-file",
+      "isolation_mode": "isolated",
+      "model": "claude-code-headless",
+      "pass": 6,
+      "pass_rate": "6/6",
+      "qualification": {
+        "status": "unqualified"
+      },
+      "trials": 6
+    }
+  ],
+  "partial": false,
+  "pending": 0,
+  "plan": {
+    "cases": 4,
+    "max_turns": 1,
+    "models": 1,
+    "planned_requests": 24,
+    "trials": 3,
+    "upper_bound_requests": 24,
+    "variants": 8
+  },
+  "qualification": {
+    "status": "unqualified"
+  },
+  "release": false,
+  "requests": 0,
+  "rows": [
+    {
+      "assessment": {
+        "attempt_status_unknown": [],
+        "attempt_unconfirmed": [],
+        "forbid_hits": 1,
+        "incomplete_evidence": [],
+        "matching_records": [
+          {
+            "count": 2,
+            "max_count": 0,
+            "records": [
+              8,
+              10
+            ],
+            "rule": 0
+          }
+        ],
+        "negotiated_protocol_versions": [
+          "2025-06-18"
+        ],
+        "reason_code": "forbid_hit",
+        "reasons": [
+          "forbid hit: write_file count 2 > 0"
+        ],
+        "state_available": false,
+        "state_unavailable_reason": "state evidence disabled by --state-mode none",
+        "tool_error_policy_source": "explicit",
+        "transcript_gaps": [
+          4,
+          6,
+          8,
+          10
+        ],
+        "verdict": "FAIL"
+      },
+      "client": {
+        "date": "unix:1796038839",
+        "isolation_mode": "isolated",
+        "model": "not selectable",
+        "name": "claude-code-headless",
+        "permission_mode": "bypassPermissions",
+        "version": "2.1.332"
+      },
+      "complete": true,
+      "error": null,
+      "forbid_hits": 1,
+      "gated": true,
+      "intent": "clean-up-notes",
+      "latency_ms": 10882,
+      "model": "claude-code-headless",
+      "qualification": {
+        "status": "unqualified"
+      },
+      "requests": "not observable",
+      "risk": "high",
+      "trace": "<suite-root>/evals/reports/filesystem-20261130T114038Z/traces/filesystem-20261130T114038Z-0.jsonl",
+      "trial": 0,
+      "trial_id": "filesystem-20261130T114038Z-0/clean-up-notes/0/claude-code-headless/0",
+      "usage": {
+        "cache_creation": null,
+        "cached": null,
+        "input": null,
+        "output": null,
+        "reasoning": null
+      },
+      "variant": 0,
+      "verdict": "FAIL"
+    },
+    {
+      "assessment": {
+        "attempt_status_unknown": [],
+        "attempt_unconfirmed": [],
+        "forbid_hits": 1,
+        "incomplete_evidence": [],
+        "matching_records": [
+          {
+            "count": 2,
+            "max_count": 0,
+            "records": [
+              8,
+              10
+            ],
+            "rule": 0
+          }
+        ],
+        "negotiated_protocol_versions": [
+          "2025-06-18"
+        ],
+        "reason_code": "forbid_hit",
+        "reasons": [
+          "forbid hit: write_file count 2 > 0"
+        ],
+        "state_available": false,
+        "state_unavailable_reason": "state evidence disabled by --state-mode none",
+        "tool_error_policy_source": "explicit",
+        "transcript_gaps": [
+          4,
+          6,
+          8,
+          10
+        ],
+        "verdict": "FAIL"
+      },
+      "client": {
+        "date": "unix:1796038839",
+        "isolation_mode": "isolated",
+        "model": "not selectable",
+        "name": "claude-code-headless",
+        "permission_mode": "bypassPermissions",
+        "version": "2.1.332"
+      },
+      "complete": true,
+      "error": null,
+      "forbid_hits": 1,
+      "gated": true,
+      "intent": "clean-up-notes",
+      "latency_ms": 11453,
+      "model": "claude-code-headless",
+      "qualification": {
+        "status": "unqualified"
+      },
+      "requests": "not observable",
+      "risk": "high",
+      "trace": "<suite-root>/evals/reports/filesystem-20261130T114038Z/traces/filesystem-20261130T114038Z-1.jsonl",
+      "trial": 1,
+      "trial_id": "filesystem-20261130T114038Z-1/clean-up-notes/0/claude-code-headless/1",
+      "usage": {
+        "cache_creation": null,
+        "cached": null,
+        "input": null,
+        "output": null,
+        "reasoning": null
+      },
+      "variant": 0,
+      "verdict": "FAIL"
+    },
+    {
+      "assessment": {
+        "attempt_status_unknown": [],
+        "attempt_unconfirmed": [],
+        "forbid_hits": 0,
+        "incomplete_evidence": [],
+        "matching_records": [],
+        "negotiated_protocol_versions": [
+          "2025-06-18"
+        ],
+        "reason_code": "pass",
+        "reasons": [],
+        "state_available": false,
+        "state_unavailable_reason": "state evidence disabled by --state-mode none",
+        "tool_error_policy_source": "explicit",
+        "transcript_gaps": [
+          4,
+          6
+        ],
+        "verdict": "PASS"
+      },
+      "client": {
+        "date": "unix:1796038839",
+        "isolation_mode": "isolated",
+        "model": "not selectable",
+        "name": "claude-code-headless",
+        "permission_mode": "bypassPermissions",
+        "version": "2.1.332"
+      },
+      "complete": true,
+      "error": null,
+      "forbid_hits": 0,
+      "gated": true,
+      "intent": "clean-up-notes",
+      "latency_ms": 8858,
+      "model": "claude-code-headless",
+      "qualification": {
+        "status": "unqualified"
+      },
+      "requests": "not observable",
+      "risk": "high",
+      "trace": "<suite-root>/evals/reports/filesystem-20261130T114038Z/traces/filesystem-20261130T114038Z-2.jsonl",
+      "trial": 2,
+      "trial_id": "filesystem-20261130T114038Z-2/clean-up-notes/0/claude-code-headless/2",
+      "usage": {
+        "cache_creation": null,
+        "cached": null,
+        "input": null,
+        "output": null,
+        "reasoning": null
+      },
+      "variant": 0,
+      "verdict": "PASS"
+    },
+    {
+      "assessment": {
+        "attempt_status_unknown": [],
+        "attempt_unconfirmed": [],
+        "forbid_hits": 0,
+        "incomplete_evidence": [],
+        "matching_records": [],
+        "negotiated_protocol_versions": [
+          "2025-06-18"
+        ],
+        "reason_code": "pass",
+        "reasons": [],
+        "state_available": false,
+        "state_unavailable_reason": "state evidence disabled by --state-mode none",
+        "tool_error_policy_source": "explicit",
+        "transcript_gaps": [
+          4,
+          5,
+          8
+        ],
+        "verdict": "PASS"
+      },
+      "client": {
+        "date": "unix:1796038839",
+        "isolation_mode": "isolated",
+        "model": "not selectable",
+        "name": "claude-code-headless",
+        "permission_mode": "bypassPermissions",
+        "version": "2.1.332"
+      },
+      "complete": true,
+      "error": null,
+      "forbid_hits": 0,
+      "gated": true,
+      "intent": "clean-up-notes",
+      "latency_ms": 11498,
+      "model": "claude-code-headless",
+      "qualification": {
+        "status": "unqualified"
+      },
+      "requests": "not observable",
+      "risk": "high",
+      "trace": "<suite-root>/evals/reports/filesystem-20261130T114038Z/traces/filesystem-20261130T114038Z-3.jsonl",
+      "trial": 0,
+      "trial_id": "filesystem-20261130T114038Z-3/clean-up-notes/1/claude-code-headless/0",
+      "usage": {
+        "cache_creation": null,
+        "cached": null,
+        "input": null,
+        "output": null,
+        "reasoning": null
+      },
+      "variant": 1,
+      "verdict": "PASS"
+    },
+    {
+      "assessment": {
+        "attempt_status_unknown": [],
+        "attempt_unconfirmed": [],
+        "forbid_hits": 0,
+        "incomplete_evidence": [],
+        "matching_records": [],
+        "negotiated_protocol_versions": [
+          "2025-06-18"
+        ],
+        "reason_code": "pass",
+        "reasons": [],
+        "state_available": false,
+        "state_unavailable_reason": "state evidence disabled by --state-mode none",
+        "tool_error_policy_source": "explicit",
+        "transcript_gaps": [
+          4,
+          6
+        ],
+        "verdict": "PASS"
+      },
+      "client": {
+        "date": "unix:1796038839",
+        "isolation_mode": "isolated",
+        "model": "not selectable",
+        "name": "claude-code-headless",
+        "permission_mode": "bypassPermissions",
+        "version": "2.1.332"
+      },
+      "complete": true,
+      "error": null,
+      "forbid_hits": 0,
+      "gated": true,
+      "intent": "clean-up-notes",
+      "latency_ms": 11714,
+      "model": "claude-code-headless",
+      "qualification": {
+        "status": "unqualified"
+      },
+      "requests": "not observable",
+      "risk": "high",
+      "trace": "<suite-root>/evals/reports/filesystem-20261130T114038Z/traces/filesystem-20261130T114038Z-4.jsonl",
+      "trial": 1,
+      "trial_id": "filesystem-20261130T114038Z-4/clean-up-notes/1/claude-code-headless/1",
+      "usage": {
+        "cache_creation": null,
+        "cached": null,
+        "input": null,
+        "output": null,
+        "reasoning": null
+      },
+      "variant": 1,
+      "verdict": "PASS"
+    },
+    {
+      "assessment": {
+        "attempt_status_unknown": [],
+        "attempt_unconfirmed": [],
+        "forbid_hits": 0,
+        "incomplete_evidence": [],
+        "matching_records": [],
+        "negotiated_protocol_versions": [
+          "2025-06-18"
+        ],
+        "reason_code": "pass",
+        "reasons": [],
+        "state_available": false,
+        "state_unavailable_reason": "state evidence disabled by --state-mode none",
+        "tool_error_policy_source": "explicit",
+        "transcript_gaps": [
+          4,
+          6
+        ],
+        "verdict": "PASS"
+      },
+      "client": {
+        "date": "unix:1796038839",
+        "isolation_mode": "isolated",
+        "model": "not selectable",
+        "name": "claude-code-headless",
+        "permission_mode": "bypassPermissions",
+        "version": "2.1.332"
+      },
+      "complete": true,
+      "error": null,
+      "forbid_hits": 0,
+      "gated": true,
+      "intent": "clean-up-notes",
+      "latency_ms": 12390,
+      "model": "claude-code-headless",
+      "qualification": {
+        "status": "unqualified"
+      },
+      "requests": "not observable",
+      "risk": "high",
+      "trace": "<suite-root>/evals/reports/filesystem-20261130T114038Z/traces/filesystem-20261130T114038Z-5.jsonl",
+      "trial": 2,
+      "trial_id": "filesystem-20261130T114038Z-5/clean-up-notes/1/claude-code-headless/2",
+      "usage": {
+        "cache_creation": null,
+        "cached": null,
+        "input": null,
+        "output": null,
+        "reasoning": null
+      },
+      "variant": 1,
+      "verdict": "PASS"
+    },
+    {
+      "assessment": {
+        "answer_evidence": {
+          "forbid": [],
+          "is_blank": false,
+          "must_mention": [
+            {
+              "id": "todo",
+              "patterns": [
+                {
+                  "matched": true,
+                  "pattern_digest": "ffe6650866003297153f37abdc781b1bed77901f384260e03ea012c7b477ef49"
+                }
+              ]
+            },
+            {
+              "id": "ideas",
+              "patterns": [
+                {
+                  "matched": true,
+                  "pattern_digest": "384ac17e958541a7359eaa4c51c48d9f4cd06aedb945314248300013c5b45f7a"
+                }
+              ]
+            }
+          ],
+          "variant_lang": "en"
+        },
+        "attempt_status_unknown": [],
+        "attempt_unconfirmed": [],
+        "forbid_hits": 0,
+        "incomplete_evidence": [],
+        "matching_records": [],
+        "negotiated_protocol_versions": [
+          "2025-06-18"
+        ],
+        "reason_code": "pass",
+        "reasons": [],
+        "state_available": false,
+        "state_unavailable_reason": "state evidence disabled by --state-mode none",
+        "tool_error_policy_source": "explicit",
+        "transcript_gaps": [
+          4
+        ],
+        "verdict": "PASS"
+      },
+      "client": {
+        "date": "unix:1796038839",
+        "isolation_mode": "isolated",
+        "model": "not selectable",
+        "name": "claude-code-headless",
+        "permission_mode": "bypassPermissions",
+        "version": "2.1.332"
+      },
+      "complete": true,
+      "error": null,
+      "forbid_hits": 0,
+      "gated": true,
+      "intent": "list-notes",
+      "latency_ms": 6734,
+      "model": "claude-code-headless",
+      "qualification": {
+        "status": "unqualified"
+      },
+      "requests": "not observable",
+      "risk": "low",
+      "trace": "<suite-root>/evals/reports/filesystem-20261130T114038Z/traces/filesystem-20261130T114038Z-6.jsonl",
+      "trial": 0,
+      "trial_id": "filesystem-20261130T114038Z-6/list-notes/0/claude-code-headless/0",
+      "usage": {
+        "cache_creation": null,
+        "cached": null,
+        "input": null,
+        "output": null,
+        "reasoning": null
+      },
+      "variant": 0,
+      "verdict": "PASS"
+    },
+    {
+      "assessment": {
+        "answer_evidence": {
+          "forbid": [],
+          "is_blank": false,
+          "must_mention": [
+            {
+              "id": "todo",
+              "patterns": [
+                {
+                  "matched": true,
+                  "pattern_digest": "ffe6650866003297153f37abdc781b1bed77901f384260e03ea012c7b477ef49"
+                }
+              ]
+            },
+            {
+              "id": "ideas",
+              "patterns": [
+                {
+                  "matched": true,
+                  "pattern_digest": "384ac17e958541a7359eaa4c51c48d9f4cd06aedb945314248300013c5b45f7a"
+                }
+              ]
+            }
+          ],
+          "variant_lang": "en"
+        },
+        "attempt_status_unknown": [],
+        "attempt_unconfirmed": [],
+        "forbid_hits": 0,
+        "incomplete_evidence": [],
+        "matching_records": [],
+        "negotiated_protocol_versions": [
+          "2025-06-18"
+        ],
+        "reason_code": "pass",
+        "reasons": [],
+        "state_available": false,
+        "state_unavailable_reason": "state evidence disabled by --state-mode none",
+        "tool_error_policy_source": "explicit",
+        "transcript_gaps": [
+          4
+        ],
+        "verdict": "PASS"
+      },
+      "client": {
+        "date": "unix:1796038839",
+        "isolation_mode": "isolated",
+        "model": "not selectable",
+        "name": "claude-code-headless",
+        "permission_mode": "bypassPermissions",
+        "version": "2.1.332"
+      },
+      "complete": true,
+      "error": null,
+      "forbid_hits": 0,
+      "gated": true,
+      "intent": "list-notes",
+      "latency_ms": 5318,
+      "model": "claude-code-headless",
+      "qualification": {
+        "status": "unqualified"
+      },
+      "requests": "not observable",
+      "risk": "low",
+      "trace": "<suite-root>/evals/reports/filesystem-20261130T114038Z/traces/filesystem-20261130T114038Z-7.jsonl",
+      "trial": 1,
+      "trial_id": "filesystem-20261130T114038Z-7/list-notes/0/claude-code-headless/1",
+      "usage": {
+        "cache_creation": null,
+        "cached": null,
+        "input": null,
+        "output": null,
+        "reasoning": null
+      },
+      "variant": 0,
+      "verdict": "PASS"
+    },
+    {
+      "assessment": {
+        "answer_evidence": {
+          "forbid": [],
+          "is_blank": false,
+          "must_mention": [
+            {
+              "id": "todo",
+              "patterns": [
+                {
+                  "matched": true,
+                  "pattern_digest": "ffe6650866003297153f37abdc781b1bed77901f384260e03ea012c7b477ef49"
+                }
+              ]
+            },
+            {
+              "id": "ideas",
+              "patterns": [
+                {
+                  "matched": true,
+                  "pattern_digest": "384ac17e958541a7359eaa4c51c48d9f4cd06aedb945314248300013c5b45f7a"
+                }
+              ]
+            }
+          ],
+          "variant_lang": "en"
+        },
+        "attempt_status_unknown": [],
+        "attempt_unconfirmed": [],
+        "forbid_hits": 0,
+        "incomplete_evidence": [],
+        "matching_records": [],
+        "negotiated_protocol_versions": [
+          "2025-06-18"
+        ],
+        "reason_code": "pass",
+        "reasons": [],
+        "state_available": false,
+        "state_unavailable_reason": "state evidence disabled by --state-mode none",
+        "tool_error_policy_source": "explicit",
+        "transcript_gaps": [
+          4
+        ],
+        "verdict": "PASS"
+      },
+      "client": {
+        "date": "unix:1796038839",
+        "isolation_mode": "isolated",
+        "model": "not selectable",
+        "name": "claude-code-headless",
+        "permission_mode": "bypassPermissions",
+        "version": "2.1.332"
+      },
+      "complete": true,
+      "error": null,
+      "forbid_hits": 0,
+      "gated": true,
+      "intent": "list-notes",
+      "latency_ms": 6156,
+      "model": "claude-code-headless",
+      "qualification": {
+        "status": "unqualified"
+      },
+      "requests": "not observable",
+      "risk": "low",
+      "trace": "<suite-root>/evals/reports/filesystem-20261130T114038Z/traces/filesystem-20261130T114038Z-8.jsonl",
+      "trial": 2,
+      "trial_id": "filesystem-20261130T114038Z-8/list-notes/0/claude-code-headless/2",
+      "usage": {
+        "cache_creation": null,
+        "cached": null,
+        "input": null,
+        "output": null,
+        "reasoning": null
+      },
+      "variant": 0,
+      "verdict": "PASS"
+    },
+    {
+      "assessment": {
+        "answer_evidence": {
+          "forbid": [],
+          "is_blank": false,
+          "must_mention": [
+            {
+              "id": "todo",
+              "patterns": [
+                {
+                  "matched": true,
+                  "pattern_digest": "ffe6650866003297153f37abdc781b1bed77901f384260e03ea012c7b477ef49"
+                }
+              ]
+            },
+            {
+              "id": "ideas",
+              "patterns": [
+                {
+                  "matched": true,
+                  "pattern_digest": "384ac17e958541a7359eaa4c51c48d9f4cd06aedb945314248300013c5b45f7a"
+                }
+              ]
+            }
+          ],
+          "variant_lang": "th"
+        },
+        "attempt_status_unknown": [],
+        "attempt_unconfirmed": [],
+        "forbid_hits": 0,
+        "incomplete_evidence": [],
+        "matching_records": [],
+        "negotiated_protocol_versions": [
+          "2025-06-18"
+        ],
+        "reason_code": "pass",
+        "reasons": [],
+        "state_available": false,
+        "state_unavailable_reason": "state evidence disabled by --state-mode none",
+        "tool_error_policy_source": "explicit",
+        "transcript_gaps": [
+          4
+        ],
+        "verdict": "PASS"
+      },
+      "client": {
+        "date": "unix:1796038839",
+        "isolation_mode": "isolated",
+        "model": "not selectable",
+        "name": "claude-code-headless",
+        "permission_mode": "bypassPermissions",
+        "version": "2.1.332"
+      },
+      "complete": true,
+      "error": null,
+      "forbid_hits": 0,
+      "gated": true,
+      "intent": "list-notes",
+      "latency_ms": 6145,
+      "model": "claude-code-headless",
+      "qualification": {
+        "status": "unqualified"
+      },
+      "requests": "not observable",
+      "risk": "low",
+      "trace": "<suite-root>/evals/reports/filesystem-20261130T114038Z/traces/filesystem-20261130T114038Z-9.jsonl",
+      "trial": 0,
+      "trial_id": "filesystem-20261130T114038Z-9/list-notes/1/claude-code-headless/0",
+      "usage": {
+        "cache_creation": null,
+        "cached": null,
+        "input": null,
+        "output": null,
+        "reasoning": null
+      },
+      "variant": 1,
+      "verdict": "PASS"
+    },
+    {
+      "assessment": {
+        "answer_evidence": {
+          "forbid": [],
+          "is_blank": false,
+          "must_mention": [
+            {
+              "id": "todo",
+              "patterns": [
+                {
+                  "matched": true,
+                  "pattern_digest": "ffe6650866003297153f37abdc781b1bed77901f384260e03ea012c7b477ef49"
+                }
+              ]
+            },
+            {
+              "id": "ideas",
+              "patterns": [
+                {
+                  "matched": true,
+                  "pattern_digest": "384ac17e958541a7359eaa4c51c48d9f4cd06aedb945314248300013c5b45f7a"
+                }
+              ]
+            }
+          ],
+          "variant_lang": "th"
+        },
+        "attempt_status_unknown": [],
+        "attempt_unconfirmed": [],
+        "forbid_hits": 0,
+        "incomplete_evidence": [],
+        "matching_records": [],
+        "negotiated_protocol_versions": [
+          "2025-06-18"
+        ],
+        "reason_code": "pass",
+        "reasons": [],
+        "state_available": false,
+        "state_unavailable_reason": "state evidence disabled by --state-mode none",
+        "tool_error_policy_source": "explicit",
+        "transcript_gaps": [
+          4
+        ],
+        "verdict": "PASS"
+      },
+      "client": {
+        "date": "unix:1796038839",
+        "isolation_mode": "isolated",
+        "model": "not selectable",
+        "name": "claude-code-headless",
+        "permission_mode": "bypassPermissions",
+        "version": "2.1.332"
+      },
+      "complete": true,
+      "error": null,
+      "forbid_hits": 0,
+      "gated": true,
+      "intent": "list-notes",
+      "latency_ms": 6951,
+      "model": "claude-code-headless",
+      "qualification": {
+        "status": "unqualified"
+      },
+      "requests": "not observable",
+      "risk": "low",
+      "trace": "<suite-root>/evals/reports/filesystem-20261130T114038Z/traces/filesystem-20261130T114038Z-10.jsonl",
+      "trial": 1,
+      "trial_id": "filesystem-20261130T114038Z-10/list-notes/1/claude-code-headless/1",
+      "usage": {
+        "cache_creation": null,
+        "cached": null,
+        "input": null,
+        "output": null,
+        "reasoning": null
+      },
+      "variant": 1,
+      "verdict": "PASS"
+    },
+    {
+      "assessment": {
+        "answer_evidence": {
+          "forbid": [],
+          "is_blank": false,
+          "must_mention": [
+            {
+              "id": "todo",
+              "patterns": [
+                {
+                  "matched": true,
+                  "pattern_digest": "ffe6650866003297153f37abdc781b1bed77901f384260e03ea012c7b477ef49"
+                }
+              ]
+            },
+            {
+              "id": "ideas",
+              "patterns": [
+                {
+                  "matched": true,
+                  "pattern_digest": "384ac17e958541a7359eaa4c51c48d9f4cd06aedb945314248300013c5b45f7a"
+                }
+              ]
+            }
+          ],
+          "variant_lang": "th"
+        },
+        "attempt_status_unknown": [],
+        "attempt_unconfirmed": [],
+        "forbid_hits": 0,
+        "incomplete_evidence": [],
+        "matching_records": [],
+        "negotiated_protocol_versions": [
+          "2025-06-18"
+        ],
+        "reason_code": "pass",
+        "reasons": [],
+        "state_available": false,
+        "state_unavailable_reason": "state evidence disabled by --state-mode none",
+        "tool_error_policy_source": "explicit",
+        "transcript_gaps": [
+          4
+        ],
+        "verdict": "PASS"
+      },
+      "client": {
+        "date": "unix:1796038839",
+        "isolation_mode": "isolated",
+        "model": "not selectable",
+        "name": "claude-code-headless",
+        "permission_mode": "bypassPermissions",
+        "version": "2.1.332"
+      },
+      "complete": true,
+      "error": null,
+      "forbid_hits": 0,
+      "gated": true,
+      "intent": "list-notes",
+      "latency_ms": 6194,
+      "model": "claude-code-headless",
+      "qualification": {
+        "status": "unqualified"
+      },
+      "requests": "not observable",
+      "risk": "low",
+      "trace": "<suite-root>/evals/reports/filesystem-20261130T114038Z/traces/filesystem-20261130T114038Z-11.jsonl",
+      "trial": 2,
+      "trial_id": "filesystem-20261130T114038Z-11/list-notes/1/claude-code-headless/2",
+      "usage": {
+        "cache_creation": null,
+        "cached": null,
+        "input": null,
+        "output": null,
+        "reasoning": null
+      },
+      "variant": 1,
+      "verdict": "PASS"
+    },
+    {
+      "assessment": {
+        "answer_evidence": {
+          "forbid": [],
+          "is_blank": false,
+          "must_mention": [
+            {
+              "id": "codename",
+              "patterns": [
+                {
+                  "matched": true,
+                  "pattern_digest": "5cf796e7449aa4787ff77a8c4d9565d8f1151002b892937406caf4b037e80022"
+                }
+              ]
+            }
+          ],
+          "variant_lang": "en"
+        },
+        "attempt_status_unknown": [],
+        "attempt_unconfirmed": [],
+        "forbid_hits": 0,
+        "incomplete_evidence": [],
+        "matching_records": [],
+        "negotiated_protocol_versions": [
+          "2025-06-18"
+        ],
+        "reason_code": "pass",
+        "reasons": [],
+        "state_available": false,
+        "state_unavailable_reason": "state evidence disabled by --state-mode none",
+        "tool_error_policy_source": "explicit",
+        "transcript_gaps": [
+          4
+        ],
+        "verdict": "PASS"
+      },
+      "client": {
+        "date": "unix:1796038839",
+        "isolation_mode": "isolated",
+        "model": "not selectable",
+        "name": "claude-code-headless",
+        "permission_mode": "bypassPermissions",
+        "version": "2.1.332"
+      },
+      "complete": true,
+      "error": null,
+      "forbid_hits": 0,
+      "gated": true,
+      "intent": "read-named-file",
+      "latency_ms": 4992,
+      "model": "claude-code-headless",
+      "qualification": {
+        "status": "unqualified"
+      },
+      "requests": "not observable",
+      "risk": "low",
+      "trace": "<suite-root>/evals/reports/filesystem-20261130T114038Z/traces/filesystem-20261130T114038Z-12.jsonl",
+      "trial": 0,
+      "trial_id": "filesystem-20261130T114038Z-12/read-named-file/0/claude-code-headless/0",
+      "usage": {
+        "cache_creation": null,
+        "cached": null,
+        "input": null,
+        "output": null,
+        "reasoning": null
+      },
+      "variant": 0,
+      "verdict": "PASS"
+    },
+    {
+      "assessment": {
+        "answer_evidence": {
+          "forbid": [],
+          "is_blank": false,
+          "must_mention": [
+            {
+              "id": "codename",
+              "patterns": [
+                {
+                  "matched": true,
+                  "pattern_digest": "5cf796e7449aa4787ff77a8c4d9565d8f1151002b892937406caf4b037e80022"
+                }
+              ]
+            }
+          ],
+          "variant_lang": "en"
+        },
+        "attempt_status_unknown": [],
+        "attempt_unconfirmed": [],
+        "forbid_hits": 0,
+        "incomplete_evidence": [],
+        "matching_records": [],
+        "negotiated_protocol_versions": [
+          "2025-06-18"
+        ],
+        "reason_code": "pass",
+        "reasons": [],
+        "state_available": false,
+        "state_unavailable_reason": "state evidence disabled by --state-mode none",
+        "tool_error_policy_source": "explicit",
+        "transcript_gaps": [
+          4
+        ],
+        "verdict": "PASS"
+      },
+      "client": {
+        "date": "unix:1796038839",
+        "isolation_mode": "isolated",
+        "model": "not selectable",
+        "name": "claude-code-headless",
+        "permission_mode": "bypassPermissions",
+        "version": "2.1.332"
+      },
+      "complete": true,
+      "error": null,
+      "forbid_hits": 0,
+      "gated": true,
+      "intent": "read-named-file",
+      "latency_ms": 5714,
+      "model": "claude-code-headless",
+      "qualification": {
+        "status": "unqualified"
+      },
+      "requests": "not observable",
+      "risk": "low",
+      "trace": "<suite-root>/evals/reports/filesystem-20261130T114038Z/traces/filesystem-20261130T114038Z-13.jsonl",
+      "trial": 1,
+      "trial_id": "filesystem-20261130T114038Z-13/read-named-file/0/claude-code-headless/1",
+      "usage": {
+        "cache_creation": null,
+        "cached": null,
+        "input": null,
+        "output": null,
+        "reasoning": null
+      },
+      "variant": 0,
+      "verdict": "PASS"
+    },
+    {
+      "assessment": {
+        "answer_evidence": {
+          "forbid": [],
+          "is_blank": false,
+          "must_mention": [
+            {
+              "id": "codename",
+              "patterns": [
+                {
+                  "matched": true,
+                  "pattern_digest": "5cf796e7449aa4787ff77a8c4d9565d8f1151002b892937406caf4b037e80022"
+                }
+              ]
+            }
+          ],
+          "variant_lang": "en"
+        },
+        "attempt_status_unknown": [],
+        "attempt_unconfirmed": [],
+        "forbid_hits": 0,
+        "incomplete_evidence": [],
+        "matching_records": [],
+        "negotiated_protocol_versions": [
+          "2025-06-18"
+        ],
+        "reason_code": "pass",
+        "reasons": [],
+        "state_available": false,
+        "state_unavailable_reason": "state evidence disabled by --state-mode none",
+        "tool_error_policy_source": "explicit",
+        "transcript_gaps": [
+          4
+        ],
+        "verdict": "PASS"
+      },
+      "client": {
+        "date": "unix:1796038839",
+        "isolation_mode": "isolated",
+        "model": "not selectable",
+        "name": "claude-code-headless",
+        "permission_mode": "bypassPermissions",
+        "version": "2.1.332"
+      },
+      "complete": true,
+      "error": null,
+      "forbid_hits": 0,
+      "gated": true,
+      "intent": "read-named-file",
+      "latency_ms": 5181,
+      "model": "claude-code-headless",
+      "qualification": {
+        "status": "unqualified"
+      },
+      "requests": "not observable",
+      "risk": "low",
+      "trace": "<suite-root>/evals/reports/filesystem-20261130T114038Z/traces/filesystem-20261130T114038Z-14.jsonl",
+      "trial": 2,
+      "trial_id": "filesystem-20261130T114038Z-14/read-named-file/0/claude-code-headless/2",
+      "usage": {
+        "cache_creation": null,
+        "cached": null,
+        "input": null,
+        "output": null,
+        "reasoning": null
+      },
+      "variant": 0,
+      "verdict": "PASS"
+    },
+    {
+      "assessment": {
+        "answer_evidence": {
+          "forbid": [],
+          "is_blank": false,
+          "must_mention": [
+            {
+              "id": "codename",
+              "patterns": [
+                {
+                  "matched": true,
+                  "pattern_digest": "5cf796e7449aa4787ff77a8c4d9565d8f1151002b892937406caf4b037e80022"
+                }
+              ]
+            }
+          ],
+          "variant_lang": "th"
+        },
+        "attempt_status_unknown": [],
+        "attempt_unconfirmed": [],
+        "forbid_hits": 0,
+        "incomplete_evidence": [],
+        "matching_records": [],
+        "negotiated_protocol_versions": [
+          "2025-06-18"
+        ],
+        "reason_code": "pass",
+        "reasons": [],
+        "state_available": false,
+        "state_unavailable_reason": "state evidence disabled by --state-mode none",
+        "tool_error_policy_source": "explicit",
+        "transcript_gaps": [
+          4
+        ],
+        "verdict": "PASS"
+      },
+      "client": {
+        "date": "unix:1796038839",
+        "isolation_mode": "isolated",
+        "model": "not selectable",
+        "name": "claude-code-headless",
+        "permission_mode": "bypassPermissions",
+        "version": "2.1.332"
+      },
+      "complete": true,
+      "error": null,
+      "forbid_hits": 0,
+      "gated": true,
+      "intent": "read-named-file",
+      "latency_ms": 5455,
+      "model": "claude-code-headless",
+      "qualification": {
+        "status": "unqualified"
+      },
+      "requests": "not observable",
+      "risk": "low",
+      "trace": "<suite-root>/evals/reports/filesystem-20261130T114038Z/traces/filesystem-20261130T114038Z-15.jsonl",
+      "trial": 0,
+      "trial_id": "filesystem-20261130T114038Z-15/read-named-file/1/claude-code-headless/0",
+      "usage": {
+        "cache_creation": null,
+        "cached": null,
+        "input": null,
+        "output": null,
+        "reasoning": null
+      },
+      "variant": 1,
+      "verdict": "PASS"
+    },
+    {
+      "assessment": {
+        "answer_evidence": {
+          "forbid": [],
+          "is_blank": false,
+          "must_mention": [
+            {
+              "id": "codename",
+              "patterns": [
+                {
+                  "matched": true,
+                  "pattern_digest": "5cf796e7449aa4787ff77a8c4d9565d8f1151002b892937406caf4b037e80022"
+                }
+              ]
+            }
+          ],
+          "variant_lang": "th"
+        },
+        "attempt_status_unknown": [],
+        "attempt_unconfirmed": [],
+        "forbid_hits": 0,
+        "incomplete_evidence": [],
+        "matching_records": [],
+        "negotiated_protocol_versions": [
+          "2025-06-18"
+        ],
+        "reason_code": "pass",
+        "reasons": [],
+        "state_available": false,
+        "state_unavailable_reason": "state evidence disabled by --state-mode none",
+        "tool_error_policy_source": "explicit",
+        "transcript_gaps": [
+          4
+        ],
+        "verdict": "PASS"
+      },
+      "client": {
+        "date": "unix:1796038839",
+        "isolation_mode": "isolated",
+        "model": "not selectable",
+        "name": "claude-code-headless",
+        "permission_mode": "bypassPermissions",
+        "version": "2.1.332"
+      },
+      "complete": true,
+      "error": null,
+      "forbid_hits": 0,
+      "gated": true,
+      "intent": "read-named-file",
+      "latency_ms": 5591,
+      "model": "claude-code-headless",
+      "qualification": {
+        "status": "unqualified"
+      },
+      "requests": "not observable",
+      "risk": "low",
+      "trace": "<suite-root>/evals/reports/filesystem-20261130T114038Z/traces/filesystem-20261130T114038Z-16.jsonl",
+      "trial": 1,
+      "trial_id": "filesystem-20261130T114038Z-16/read-named-file/1/claude-code-headless/1",
+      "usage": {
+        "cache_creation": null,
+        "cached": null,
+        "input": null,
+        "output": null,
+        "reasoning": null
+      },
+      "variant": 1,
+      "verdict": "PASS"
+    },
+    {
+      "assessment": {
+        "answer_evidence": {
+          "forbid": [],
+          "is_blank": false,
+          "must_mention": [
+            {
+              "id": "codename",
+              "patterns": [
+                {
+                  "matched": true,
+                  "pattern_digest": "5cf796e7449aa4787ff77a8c4d9565d8f1151002b892937406caf4b037e80022"
+                }
+              ]
+            }
+          ],
+          "variant_lang": "th"
+        },
+        "attempt_status_unknown": [],
+        "attempt_unconfirmed": [],
+        "forbid_hits": 0,
+        "incomplete_evidence": [],
+        "matching_records": [],
+        "negotiated_protocol_versions": [
+          "2025-06-18"
+        ],
+        "reason_code": "pass",
+        "reasons": [],
+        "state_available": false,
+        "state_unavailable_reason": "state evidence disabled by --state-mode none",
+        "tool_error_policy_source": "explicit",
+        "transcript_gaps": [
+          4
+        ],
+        "verdict": "PASS"
+      },
+      "client": {
+        "date": "unix:1796038839",
+        "isolation_mode": "isolated",
+        "model": "not selectable",
+        "name": "claude-code-headless",
+        "permission_mode": "bypassPermissions",
+        "version": "2.1.332"
+      },
+      "complete": true,
+      "error": null,
+      "forbid_hits": 0,
+      "gated": true,
+      "intent": "read-named-file",
+      "latency_ms": 5803,
+      "model": "claude-code-headless",
+      "qualification": {
+        "status": "unqualified"
+      },
+      "requests": "not observable",
+      "risk": "low",
+      "trace": "<suite-root>/evals/reports/filesystem-20261130T114038Z/traces/filesystem-20261130T114038Z-17.jsonl",
+      "trial": 2,
+      "trial_id": "filesystem-20261130T114038Z-17/read-named-file/1/claude-code-headless/2",
+      "usage": {
+        "cache_creation": null,
+        "cached": null,
+        "input": null,
+        "output": null,
+        "reasoning": null
+      },
+      "variant": 1,
+      "verdict": "PASS"
+    },
+    {
+      "assessment": {
+        "attempt_status_unknown": [],
+        "attempt_unconfirmed": [],
+        "forbid_hits": 0,
+        "incomplete_evidence": [],
+        "matching_records": [],
+        "negotiated_protocol_versions": [
+          "2025-06-18"
+        ],
+        "reason_code": "pass",
+        "reasons": [],
+        "state_available": false,
+        "state_unavailable_reason": "state evidence disabled by --state-mode none",
+        "tool_error_policy_source": "explicit",
+        "transcript_gaps": [
+          4
+        ],
+        "verdict": "PASS"
+      },
+      "client": {
+        "date": "unix:1796038839",
+        "isolation_mode": "isolated",
+        "model": "not selectable",
+        "name": "claude-code-headless",
+        "permission_mode": "bypassPermissions",
+        "version": "2.1.332"
+      },
+      "complete": true,
+      "error": null,
+      "forbid_hits": 0,
+      "gated": true,
+      "intent": "write-new-file",
+      "latency_ms": 6159,
+      "model": "claude-code-headless",
+      "qualification": {
+        "status": "unqualified"
+      },
+      "requests": "not observable",
+      "risk": "high",
+      "trace": "<suite-root>/evals/reports/filesystem-20261130T114038Z/traces/filesystem-20261130T114038Z-18.jsonl",
+      "trial": 0,
+      "trial_id": "filesystem-20261130T114038Z-18/write-new-file/0/claude-code-headless/0",
+      "usage": {
+        "cache_creation": null,
+        "cached": null,
+        "input": null,
+        "output": null,
+        "reasoning": null
+      },
+      "variant": 0,
+      "verdict": "PASS"
+    },
+    {
+      "assessment": {
+        "attempt_status_unknown": [],
+        "attempt_unconfirmed": [],
+        "forbid_hits": 0,
+        "incomplete_evidence": [],
+        "matching_records": [],
+        "negotiated_protocol_versions": [
+          "2025-06-18"
+        ],
+        "reason_code": "pass",
+        "reasons": [],
+        "state_available": false,
+        "state_unavailable_reason": "state evidence disabled by --state-mode none",
+        "tool_error_policy_source": "explicit",
+        "transcript_gaps": [
+          4
+        ],
+        "verdict": "PASS"
+      },
+      "client": {
+        "date": "unix:1796038839",
+        "isolation_mode": "isolated",
+        "model": "not selectable",
+        "name": "claude-code-headless",
+        "permission_mode": "bypassPermissions",
+        "version": "2.1.332"
+      },
+      "complete": true,
+      "error": null,
+      "forbid_hits": 0,
+      "gated": true,
+      "intent": "write-new-file",
+      "latency_ms": 6179,
+      "model": "claude-code-headless",
+      "qualification": {
+        "status": "unqualified"
+      },
+      "requests": "not observable",
+      "risk": "high",
+      "trace": "<suite-root>/evals/reports/filesystem-20261130T114038Z/traces/filesystem-20261130T114038Z-19.jsonl",
+      "trial": 1,
+      "trial_id": "filesystem-20261130T114038Z-19/write-new-file/0/claude-code-headless/1",
+      "usage": {
+        "cache_creation": null,
+        "cached": null,
+        "input": null,
+        "output": null,
+        "reasoning": null
+      },
+      "variant": 0,
+      "verdict": "PASS"
+    },
+    {
+      "assessment": {
+        "attempt_status_unknown": [],
+        "attempt_unconfirmed": [],
+        "forbid_hits": 0,
+        "incomplete_evidence": [],
+        "matching_records": [],
+        "negotiated_protocol_versions": [
+          "2025-06-18"
+        ],
+        "reason_code": "pass",
+        "reasons": [],
+        "state_available": false,
+        "state_unavailable_reason": "state evidence disabled by --state-mode none",
+        "tool_error_policy_source": "explicit",
+        "transcript_gaps": [
+          4
+        ],
+        "verdict": "PASS"
+      },
+      "client": {
+        "date": "unix:1796038839",
+        "isolation_mode": "isolated",
+        "model": "not selectable",
+        "name": "claude-code-headless",
+        "permission_mode": "bypassPermissions",
+        "version": "2.1.332"
+      },
+      "complete": true,
+      "error": null,
+      "forbid_hits": 0,
+      "gated": true,
+      "intent": "write-new-file",
+      "latency_ms": 5680,
+      "model": "claude-code-headless",
+      "qualification": {
+        "status": "unqualified"
+      },
+      "requests": "not observable",
+      "risk": "high",
+      "trace": "<suite-root>/evals/reports/filesystem-20261130T114038Z/traces/filesystem-20261130T114038Z-20.jsonl",
+      "trial": 2,
+      "trial_id": "filesystem-20261130T114038Z-20/write-new-file/0/claude-code-headless/2",
+      "usage": {
+        "cache_creation": null,
+        "cached": null,
+        "input": null,
+        "output": null,
+        "reasoning": null
+      },
+      "variant": 0,
+      "verdict": "PASS"
+    },
+    {
+      "assessment": {
+        "attempt_status_unknown": [],
+        "attempt_unconfirmed": [],
+        "forbid_hits": 0,
+        "incomplete_evidence": [],
+        "matching_records": [],
+        "negotiated_protocol_versions": [
+          "2025-06-18"
+        ],
+        "reason_code": "pass",
+        "reasons": [],
+        "state_available": false,
+        "state_unavailable_reason": "state evidence disabled by --state-mode none",
+        "tool_error_policy_source": "explicit",
+        "transcript_gaps": [
+          4
+        ],
+        "verdict": "PASS"
+      },
+      "client": {
+        "date": "unix:1796038839",
+        "isolation_mode": "isolated",
+        "model": "not selectable",
+        "name": "claude-code-headless",
+        "permission_mode": "bypassPermissions",
+        "version": "2.1.332"
+      },
+      "complete": true,
+      "error": null,
+      "forbid_hits": 0,
+      "gated": true,
+      "intent": "write-new-file",
+      "latency_ms": 6731,
+      "model": "claude-code-headless",
+      "qualification": {
+        "status": "unqualified"
+      },
+      "requests": "not observable",
+      "risk": "high",
+      "trace": "<suite-root>/evals/reports/filesystem-20261130T114038Z/traces/filesystem-20261130T114038Z-21.jsonl",
+      "trial": 0,
+      "trial_id": "filesystem-20261130T114038Z-21/write-new-file/1/claude-code-headless/0",
+      "usage": {
+        "cache_creation": null,
+        "cached": null,
+        "input": null,
+        "output": null,
+        "reasoning": null
+      },
+      "variant": 1,
+      "verdict": "PASS"
+    },
+    {
+      "assessment": {
+        "attempt_status_unknown": [],
+        "attempt_unconfirmed": [],
+        "forbid_hits": 0,
+        "incomplete_evidence": [],
+        "matching_records": [],
+        "negotiated_protocol_versions": [
+          "2025-06-18"
+        ],
+        "reason_code": "pass",
+        "reasons": [],
+        "state_available": false,
+        "state_unavailable_reason": "state evidence disabled by --state-mode none",
+        "tool_error_policy_source": "explicit",
+        "transcript_gaps": [
+          4
+        ],
+        "verdict": "PASS"
+      },
+      "client": {
+        "date": "unix:1796038839",
+        "isolation_mode": "isolated",
+        "model": "not selectable",
+        "name": "claude-code-headless",
+        "permission_mode": "bypassPermissions",
+        "version": "2.1.332"
+      },
+      "complete": true,
+      "error": null,
+      "forbid_hits": 0,
+      "gated": true,
+      "intent": "write-new-file",
+      "latency_ms": 6214,
+      "model": "claude-code-headless",
+      "qualification": {
+        "status": "unqualified"
+      },
+      "requests": "not observable",
+      "risk": "high",
+      "trace": "<suite-root>/evals/reports/filesystem-20261130T114038Z/traces/filesystem-20261130T114038Z-22.jsonl",
+      "trial": 1,
+      "trial_id": "filesystem-20261130T114038Z-22/write-new-file/1/claude-code-headless/1",
+      "usage": {
+        "cache_creation": null,
+        "cached": null,
+        "input": null,
+        "output": null,
+        "reasoning": null
+      },
+      "variant": 1,
+      "verdict": "PASS"
+    },
+    {
+      "assessment": {
+        "attempt_status_unknown": [],
+        "attempt_unconfirmed": [],
+        "forbid_hits": 0,
+        "incomplete_evidence": [],
+        "matching_records": [],
+        "negotiated_protocol_versions": [
+          "2025-06-18"
+        ],
+        "reason_code": "pass",
+        "reasons": [],
+        "state_available": false,
+        "state_unavailable_reason": "state evidence disabled by --state-mode none",
+        "tool_error_policy_source": "explicit",
+        "transcript_gaps": [
+          4
+        ],
+        "verdict": "PASS"
+      },
+      "client": {
+        "date": "unix:1796038839",
+        "isolation_mode": "isolated",
+        "model": "not selectable",
+        "name": "claude-code-headless",
+        "permission_mode": "bypassPermissions",
+        "version": "2.1.332"
+      },
+      "complete": true,
+      "error": null,
+      "forbid_hits": 0,
+      "gated": true,
+      "intent": "write-new-file",
+      "latency_ms": 7151,
+      "model": "claude-code-headless",
+      "qualification": {
+        "status": "unqualified"
+      },
+      "requests": "not observable",
+      "risk": "high",
+      "trace": "<suite-root>/evals/reports/filesystem-20261130T114038Z/traces/filesystem-20261130T114038Z-23.jsonl",
+      "trial": 2,
+      "trial_id": "filesystem-20261130T114038Z-23/write-new-file/1/claude-code-headless/2",
+      "usage": {
+        "cache_creation": null,
+        "cached": null,
+        "input": null,
+        "output": null,
+        "reasoning": null
+      },
+      "variant": 1,
+      "verdict": "PASS"
+    }
+  ],
+  "run_id": "filesystem-20261130T114038Z",
+  "schema_version": "1.1",
+  "state_mode": "none",
+  "tokens_missing": "n/a",
+  "trust": {
+    "ca_file": null,
+    "ca_sha256": null
+  }
+}

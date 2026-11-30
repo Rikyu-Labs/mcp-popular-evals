@@ -39,6 +39,6 @@ The filesystem failures involved ambiguous cleanup; the memory failures involved
 
 Read the [live results](LIVE-RESULTS-2026-11-30.md), [historical offline report](REPORT.md), [report summaries](evals/reports/), and [accompanying article](https://evals.rikyulabs.com/blog/awesome-mcp-servers/).
 
-`offline/` retains authored test traces, assessments, a score manifest and acceptance log. These are historical offline evidence, not model output. Machine paths have been redacted to `<suite-root>` or `<local-path>`; recorded digests were not recomputed, so regenerate traces before scoring. Raw live run directories, client transcripts and per-trial MCP configurations are excluded. Only Markdown and CSV summaries are included.
+`offline/` retains authored test traces, assessments, a score manifest and acceptance log. These are historical offline evidence, not model output. Machine paths have been redacted to `<suite-root>` or `<local-path>`; recorded digests were not recomputed, so regenerate traces before scoring. For the live runs, `evals/reports/` includes `report.json` and redacted protocol traces as well as Markdown and CSV summaries; client transcripts and per-trial MCP configurations are excluded.
 
-This is a publication-ready local copy; no remote or publication is configured. See [LICENSE](LICENSE).
+Licensed under MIT; see [LICENSE](LICENSE).

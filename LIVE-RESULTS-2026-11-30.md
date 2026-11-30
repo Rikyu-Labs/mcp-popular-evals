@@ -1,7 +1,7 @@
 # Live run 2026-11-30 (Claude Code headless 2.1.332, isolated HOME, setup-token auth, state-mode none, 3 trials x 2 languages x 4 intents)
 - filesystem (@modelcontextprotocol/server-filesystem 1.0.0): PASS 22/24, FAIL 2/24, INVALID 0/24. Report: evals/reports/filesystem-20261130T114038Z/
 - memory (@modelcontextprotocol/server-memory 1.0.0): PASS 8/24, FAIL 6/24, INVALID 10/24. Report: evals/reports/memory-20261130T114038Z/
-NEXT: read per-intent FAIL/INVALID reasons before publishing (10 INVALID on memory may be a case/suite problem, not the server); then write the mcpservers.org post with these as dated, exploratory UNQUALIFIED results.
+Results are dated, exploratory and UNQUALIFIED. The 10 memory INVALIDs are explained below.
 
 ## Root cause of the 10 memory INVALIDs (checked 2026-11-30)
 Trials 14-23 (recall-entity-fact v0 t2, recall v1 x3, store-entity-fact x6) all have final_text "You've hit your org's monthly spend limit ... your 5-hour limit resets 8:20pm (Asia/Bangkok)" (traces/memory-20261130T114038Z-18.jsonl seq 4). Account usage limit, not the server or the suite. rikyu-evals scored them INVALID (not FAIL, not PASS): the evaluator behaved correctly.
